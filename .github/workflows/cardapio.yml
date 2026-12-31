@@ -1,0 +1,35 @@
+name: Atualizar cardápio do RU
+
+# Todo dia às 06:30 (Brasília) baixa os PDFs novos de ru.unb.br e atualiza site/cardapio.json.
+# Quando o arquivo muda, o commit abaixo faz o Netlify publicar de novo.
+on:
+  schedule:
+    - cron: "30 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cardapio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar leitor de PDF
+        run: pip install pdfplumber
+      - name: Ler os PDFs do RU
+        run: python scripts/atualizar_cardapio.py
+      - name: Salvar se mudou
+        run: |
+          if [ -n "$(git status --porcelain site/cardapio.json)" ]; then
+            git config user.name "cardapio-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add site/cardapio.json
+            git commit -m "Atualiza cardápio do RU"
+            git push
+          else
+            echo "Sem mudanças."
+          fi
