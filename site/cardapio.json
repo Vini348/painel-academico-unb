@@ -1,0 +1,916 @@
+{
+ "atualizado_em": "2026-12-19T12:00:00Z",
+ "semanas": [
+  {
+   "unidade": "gama",
+   "nome": "Gama (FCTE)",
+   "inicio": "2026-12-07",
+   "fim": "2026-12-11",
+   "pdf": "https://ru.unb.br/wp-content/uploads/2026/12/Gama-Semana-04-07-12-a-13-12.pdf",
+   "origem": "manual",
+   "refeicoes": {
+    "cafe": {
+     "nome": "Café da manhã",
+     "dias": {
+      "2026-12-07": [
+       {
+        "r": "BEBIDAS",
+        "i": [
+         "Leite integral",
+         "Bebida de soja",
+         "Café",
+         "Chá"
+        ]
+       },
+       {
+        "r": "PANIFICAÇÃO",
+        "i": [
+         "Pão francês",
+         "Pão careca"
+        ]
+       },
+       {
+        "r": "GORDURA",
+        "i": [
+         "Manteiga ou creme vegetal"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO PADRÃO",
+        "i": [
+         "Frango desfiado"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO OVOLACTOVEGETARIANO",
+        "i": [
+         "Ovos mexidos"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO VEGETARIANO ESTRITO",
+        "i": [
+         "Requeijão de ervas"
+        ]
+       },
+       {
+        "r": "FRUTA",
+        "i": [
+         "Melancia"
+        ]
+       }
+      ],
+      "2026-12-08": [
+       {
+        "r": "BEBIDAS",
+        "i": [
+         "Leite integral",
+         "Bebida de soja",
+         "Café",
+         "Chá"
+        ]
+       },
+       {
+        "r": "PANIFICAÇÃO",
+        "i": [
+         "Pão francês",
+         "Pão careca",
+         "Pão integral"
+        ]
+       },
+       {
+        "r": "GORDURA",
+        "i": [
+         "Manteiga ou creme vegetal"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO PADRÃO",
+        "i": [
+         "Carne bovina moída"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO OVOLACTOVEGETARIANO",
+        "i": [
+         "Queijo muçarela"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO VEGETARIANO ESTRITO",
+        "i": [
+         "Pasta de ervilha com manjericão"
+        ]
+       },
+       {
+        "r": "FRUTA",
+        "i": [
+         "Maçã"
+        ]
+       }
+      ],
+      "2026-12-09": [
+       {
+        "r": "BEBIDAS",
+        "i": [
+         "Leite integral",
+         "Bebida de soja",
+         "Café",
+         "Chá"
+        ]
+       },
+       {
+        "r": "PANIFICAÇÃO",
+        "i": [
+         "Pão francês",
+         "Pão careca",
+         "Pão integral"
+        ]
+       },
+       {
+        "r": "GORDURA",
+        "i": [
+         "Manteiga ou creme vegetal"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO PADRÃO",
+        "i": [
+         "Presunto"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO OVOLACTOVEGETARIANO",
+        "i": [
+         "Queijo minas"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO VEGETARIANO ESTRITO",
+        "i": [
+         "Guacamole"
+        ]
+       },
+       {
+        "r": "FRUTA",
+        "i": [
+         "Abacaxi"
+        ]
+       }
+      ],
+      "2026-12-10": [
+       {
+        "r": "BEBIDAS",
+        "i": [
+         "Leite integral",
+         "Bebida de soja",
+         "Café",
+         "Chá"
+        ]
+       },
+       {
+        "r": "PANIFICAÇÃO",
+        "i": [
+         "Pão francês",
+         "Pão careca"
+        ]
+       },
+       {
+        "r": "GORDURA",
+        "i": [
+         "Manteiga ou creme vegetal"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO PADRÃO",
+        "i": [
+         "Carne bovina desfiada"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO OVOLACTOVEGETARIANO",
+        "i": [
+         "Creme de ricota com azeitona"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO VEGETARIANO ESTRITO",
+        "i": [
+         "Amendotela"
+        ]
+       },
+       {
+        "r": "FRUTA",
+        "i": [
+         "Melão"
+        ]
+       }
+      ],
+      "2026-12-11": [
+       {
+        "r": "BEBIDAS",
+        "i": [
+         "Leite integral",
+         "Bebida de soja",
+         "Café",
+         "Chá"
+        ]
+       },
+       {
+        "r": "PANIFICAÇÃO",
+        "i": [
+         "Pão francês",
+         "Pão careca",
+         "Pão integral"
+        ]
+       },
+       {
+        "r": "GORDURA",
+        "i": [
+         "Manteiga ou creme vegetal"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO PADRÃO",
+        "i": [
+         "Queijo minas"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO OVOLACTOVEGETARIANO",
+        "i": [
+         "Bebida láctea"
+        ]
+       },
+       {
+        "r": "COMPLEMENTO VEGETARIANO ESTRITO",
+        "i": [
+         "Pasta de feijão branco com salsinha e orégano"
+        ]
+       },
+       {
+        "r": "FRUTA",
+        "i": [
+         "Salada de frutas"
+        ]
+       }
+      ]
+     },
+     "semana": [
+      {
+       "r": "OPÇÃO EXTRA",
+       "i": [
+        "Batata doce",
+        "Cuscuz de milho"
+       ]
+      }
+     ]
+    },
+    "almoco": {
+     "nome": "Almoço",
+     "dias": {
+      "2026-12-07": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Alface roxa"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Caponata de berinjela"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Salsa"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Carne ao molho de vinho"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Risoto com espinafre, ricota e castanha"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Soja refogada com legumes"
+        ]
+       },
+       {
+        "r": "GUARNIÇÃO",
+        "i": [
+         "Abóbora assada"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão carioca"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Guaraná"
+        ]
+       }
+      ],
+      "2026-12-08": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Acelga"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Cenoura ralada"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Chimichurri"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Lasanha de frango"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Bolinho de milho com soja gratinado"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Yakissoba"
+        ]
+       },
+       {
+        "r": "GUARNIÇÃO",
+        "i": [
+         "Chuchu com vagem"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão preto"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Laranja"
+        ]
+       }
+      ],
+      "2026-12-09": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Alface com mostarda"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Beterraba cozida"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Manjericão / Limão"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Suíno com cebola caramelizada"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Omelete de forno com manjericão e queijo gratinada"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Abobrinha recheada com lentilha ao sugo"
+        ]
+       },
+       {
+        "r": "GUARNIÇÃO",
+        "i": [
+         "Mix de batatas assadas"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão carioca"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Maracujá"
+        ]
+       }
+      ],
+      "2026-12-10": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Mix de folhas"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Tomate, cebola e pimentão em cubos"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Gengibre"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Silveirinha de carne"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Suflê de batata"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Quinoa com legumes refogados"
+        ]
+       },
+       {
+        "r": "GUARNIÇÃO",
+        "i": [
+         "Macarrão parafuso temperado"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão preto"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Uva"
+        ]
+       }
+      ],
+      "2026-12-11": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Repolho branco com passas"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Cenoura ralada"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Pesto / Limão"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Peixe ao molho de mostarda"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Ovos assados ao sugo"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Refogado de grão de bico"
+        ]
+       },
+       {
+        "r": "GUARNIÇÃO",
+        "i": [
+         "Abobrinha refogada"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão carioca"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Morango"
+        ]
+       }
+      ]
+     },
+     "semana": [
+      {
+       "r": "SOBREMESA",
+       "i": [
+        "Laranja",
+        "Mix de doces"
+       ]
+      },
+      {
+       "r": "OPÇÃO: Frutas",
+       "i": [
+        "Banana",
+        "Maçã",
+        "Melancia"
+       ]
+      }
+     ]
+    },
+    "jantar": {
+     "nome": "Jantar",
+     "dias": {
+      "2026-12-07": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Alface lisa com agrião"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Tabule"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Rosé / Limão"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Suíno ao molho barbecue"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Ovos mexidos com tomate e manjericão"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Refogado de lentilha"
+        ]
+       },
+       {
+        "r": "SOPA",
+        "i": [
+         "Creme de cenoura com gengibre"
+        ]
+       },
+       {
+        "r": "TORRADA",
+        "i": [
+         "Torrada"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão carioca"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Guaraná"
+        ]
+       }
+      ],
+      "2026-12-08": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Chicória"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Sunomono"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Chipotle"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Isca de carne ao molho escuro"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Bife de soja ao sugo gratinado"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Caruru de grão de bico"
+        ]
+       },
+       {
+        "r": "SOPA",
+        "i": [
+         "Caldo verde"
+        ]
+       },
+       {
+        "r": "TORRADA",
+        "i": [
+         "Torrada"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão preto"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Laranja"
+        ]
+       }
+      ],
+      "2026-12-09": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Repolho roxo"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Abóbora ralada"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Alho e limão"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Strogonoff de frango"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Risoto de espinafre com queijo"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Strogonoff vegetariano"
+        ]
+       },
+       {
+        "r": "SOPA",
+        "i": [
+         "Sopa canjiquinha"
+        ]
+       },
+       {
+        "r": "TORRADA",
+        "i": [
+         "Torrada"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão carioca"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Maracujá"
+        ]
+       }
+      ],
+      "2026-12-10": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Alface crespa com laranja"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Cenoura ralada"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Ervas finas"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Frango assado"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Tomate recheado com homus de ervilha gratinado"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Moqueca de vegetais com ervilha, palmito e castanhas"
+        ]
+       },
+       {
+        "r": "SOPA",
+        "i": [
+         "Creme de cebola caramelizada"
+        ]
+       },
+       {
+        "r": "TORRADA",
+        "i": [
+         "Torrada"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão preto"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Uva"
+        ]
+       }
+      ],
+      "2026-12-11": [
+       {
+        "r": "SALADA 1",
+        "i": [
+         "Hakussai"
+        ]
+       },
+       {
+        "r": "SALADA 2",
+        "i": [
+         "Tomate"
+        ]
+       },
+       {
+        "r": "MOLHO PARA SALADA",
+        "i": [
+         "Salsa"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL PADRÃO",
+        "i": [
+         "Carne de sol trinchada com cebola roxa"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL OVOLACTOVEGETARIANO",
+        "i": [
+         "Lasanha de brócolis"
+        ]
+       },
+       {
+        "r": "PRATO PRINCIPAL VEGETARIANO ESTRITO",
+        "i": [
+         "Guisado de legumes com grãos de soja ao leite de coco"
+        ]
+       },
+       {
+        "r": "SOPA",
+        "i": [
+         "Creme de legumes"
+        ]
+       },
+       {
+        "r": "TORRADA",
+        "i": [
+         "Torrada"
+        ]
+       },
+       {
+        "r": "ACOMPANHAMENTOS",
+        "i": [
+         "Arroz branco e integral",
+         "Feijão carioca"
+        ]
+       },
+       {
+        "r": "BEBIDA (Refresco de)",
+        "i": [
+         "Morango"
+        ]
+       }
+      ]
+     },
+     "semana": [
+      {
+       "r": "SOBREMESA",
+       "i": [
+        "Banana",
+        "Melão",
+        "Melancia",
+        "Mix de doces"
+       ]
+      },
+      {
+       "r": "OPÇÃO: Fruta",
+       "i": [
+        "Laranja"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
