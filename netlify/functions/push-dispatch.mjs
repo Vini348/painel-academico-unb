@@ -5,6 +5,8 @@ const brParts = () => {
   const v = Object.fromEntries(p.map(x => [x.type, x.value]));
   return { date: `${v.year}-${v.month}-${v.day}`, time: `${v.hour}:${v.minute}` };
 };
+const mins = (t) => Number(t.slice(0,2))*60 + Number(t.slice(3));
+const inWindow = (now, start) => mins(now) >= mins(start) && mins(now) < mins(start) + 15;
 const addDays = (iso, n) => { const d = new Date(`${iso}T12:00:00-03:00`); d.setDate(d.getDate()+n); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
 export { config };
 export default async () => {
@@ -21,22 +23,23 @@ export default async () => {
     for (const sub of subs) {
       const pref=sub.preferences||{};
       const messages=[];
-      if(pref.push!==false && pref.academic!==false && time==='08:00') {
+      if(pref.push!==false && pref.academic!==false && inWindow(time,'08:00')) {
         for(const ev of events.filter(e=>e.user_id===sub.user_id)) {
           const days=Math.round((new Date(`${ev.due_date}T00:00:00-03:00`)-new Date(`${date}T00:00:00-03:00`))/86400000);
           const lead=Math.max(0,Math.min(3,Number(pref.lead??1)));
           if(days>=0 && (days===0 || days===lead)) messages.push({key:`event-${ev.id}-${ev.due_date}-${days}`,title:days===0?'Prazo acadêmico hoje':'Prazo acadêmico se aproximando',body:`${ev.title}${ev.course_code?' · '+ev.course_code:''} — ${days===0?'vence hoje':`vence em ${days} dia(s)`}`,url:'/?page=cal'});
         }
       }
-      if(pref.push!==false && pref.ru!==false && ['07:00','10:30','16:30'].includes(time)) {
+      if(pref.push!==false && pref.ru!==false && ['07:00','10:30','16:30'].some(h=>inWindow(time,h))) {
+        const slot=['07:00','10:30','16:30'].find(h=>inWindow(time,h));
         const campus=pref.ruCampus||'darcy';
         const weekday=new Date(`${date}T12:00:00-03:00`).getDay();
         const weekend=weekday===0||weekday===6;
-        const mealAllowed=time==='07:00' ? (campus==='darcy'||campus==='planaltina'||(!weekend&&['ceilandia','gama','fazenda'].includes(campus))) : time==='10:30' ? (campus==='darcy'||campus==='planaltina'||(!weekend&&['gama','fazenda'].includes(campus))||(campus==='ceilandia'&&weekday!==0)) : (campus==='darcy'||campus==='planaltina'||(!weekend&&['ceilandia','gama'].includes(campus)));
+        const mealAllowed=slot==='07:00' ? (campus==='darcy'||campus==='planaltina'||(!weekend&&['ceilandia','gama','fazenda'].includes(campus))) : slot==='10:30' ? (campus==='darcy'||campus==='planaltina'||(!weekend&&['gama','fazenda'].includes(campus))||(campus==='ceilandia'&&weekday!==0)) : (campus==='darcy'||campus==='planaltina'||(!weekend&&['ceilandia','gama'].includes(campus)));
         if(mealAllowed) {
-          const label=time==='07:00'?'Cardápio do dia':time==='10:30'?'Horário do almoço':'Horário do jantar';
-          const meal=time==='07:00'?'Confira o café da manhã e as demais refeições':time==='10:30'?'Consulte o cardápio antes do almoço':'Consulte o cardápio antes do jantar';
-          messages.push({key:`ru-${date}-${time}`,title:`RU UnB · ${label}`,body:`${meal} em ${campus}. O cardápio e o funcionamento podem sofrer alterações.`,url:'/?page=ru'});
+          const label=slot==='07:00'?'Cardápio do dia':slot==='10:30'?'Horário do almoço':'Horário do jantar';
+          const meal=slot==='07:00'?'Confira o café da manhã e as demais refeições':slot==='10:30'?'Consulte o cardápio antes do almoço':'Consulte o cardápio antes do jantar';
+          messages.push({key:`ru-${date}-${slot}`,title:`RU UnB · ${label}`,body:`${meal} em ${campus}. O cardápio e o funcionamento podem sofrer alterações.`,url:'/?page=ru'});
         }
       }
       for(const msg of messages) {
